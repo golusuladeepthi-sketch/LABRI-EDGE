@@ -1,0 +1,66 @@
+.testimonialsSection {
+  padding: 4rem 1rem;
+  background-color: #f8fbff;
+  text-align: center;
+  
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.badgeWrapper {
+  margin-bottom: 1rem;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #e0ecff;
+  color: #4a90e2;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 0.25rem 1rem;
+  border-radius: 9999px;
+  letter-spacing: 0.1em;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1a2b48;
+  margin-bottom: 0.5rem;
+}
+
+.sectionSubtitle {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.testimonialGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+ 
+}
+
+
+@media (min-width: 768px) {
+  .testimonialGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.testimonialCard {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.testimonialText {
+  font-size: 0.95rem;
+  color: #374151;
+  line-height: 1.6;
+}

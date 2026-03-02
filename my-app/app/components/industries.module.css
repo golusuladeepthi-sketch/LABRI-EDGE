@@ -1,0 +1,85 @@
+.industries {
+  padding: 80px 20px;
+  background-color: #f9fafc;
+  text-align: center;
+ }
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #0070f3;
+  color: white;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+  }
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  font-size: 40px;
+  color: #0070f3;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 992px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+   }
+}
+
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}
+ @media (min-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);  /* ✅ fixed: rule properly closed */
+  }
+
+  .card {
+    margin: 0 auto;                          /* ✅ fixed: moved outside grid rule */
+  }
+}

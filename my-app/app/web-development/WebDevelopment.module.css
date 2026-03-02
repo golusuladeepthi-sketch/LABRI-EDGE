@@ -1,0 +1,416 @@
+/* ================= CONTAINER ================= */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  padding: 50px 0; /* Desktop padding */
+  background-color: #f5f8fb;
+}
+
+.heroFlex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.heroContent {
+  flex: 1;
+}
+
+.heroContent h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #1a2b48;
+}
+
+.heroContent p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.btnGroup {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btnFilled {
+  background: #4a90e2;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btnOutline {
+  border: 2px solid #4a90e2;
+  color: #4a90e2;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ================= HERO IMAGE ================= */
+.heroImage {
+  flex: 1;
+  text-align: center;
+}
+
+.img {
+  width: 100%;
+  height: auto;
+  max-width: 500px;
+}
+
+/* ================= 768px tablet ================= */
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 10px 0; /* Mobile padding */
+  }
+
+  .heroFlex {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+    }
+
+  .heroContent h1 {
+    font-size: 1.8rem;
+  }
+
+  .heroContent p {
+    font-size: 0.95rem;
+  }
+
+  .btnGroup {
+    justify-content: center;
+  }
+
+  .img {
+    max-width: 100%;
+  }
+
+  
+}
+/* ================= GLOBAL CONTAINER ================= */
+.containerCenter {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* ================= FEATURES SECTION ================= */
+.features {
+  padding: 50px 0;
+  background: #ffffff;
+}
+
+.features h3 {
+  font-size: 2rem;
+  margin-bottom: 35px;
+  color: #1a2b48;
+}
+
+.featureList {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.featureItem {
+  background: #f5f8fb;
+  padding: 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #4a90e2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+
+/* ================= CARD SECTION ================= */
+.wrapper {
+  background-color: #f0f4f8;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  max-width: 700px;
+  padding: 40px;
+  text-align: center;
+}
+
+.iconContainer {
+  margin-bottom: 20px;
+}
+
+.iconMonitor {
+  width: 60px;
+  height: 40px;
+  border: 3px solid #0056b3;
+  border-radius: 4px;
+  display: inline-block;
+  position: relative;
+}
+
+.iconMonitor::after {
+  content: "⚙️";
+  font-size: 24px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.card h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1a2b3c;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #66788a;
+}
+
+.btn {
+  background-color: #448aff;
+  color: #fff;
+  padding: 14px 35px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.process {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.processSteps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 60px;
+  gap: 10px;
+}
+
+.btn:hover {
+  background-color: #3378ef;
+  transform: translateY(-2px);
+}
+
+/* ================= TECHNOLOGIES SECTION ================= */
+.techSection {
+  padding: 50px 0;
+  background-color: #f0f4ff;
+  text-align: center;
+}
+
+.techSection h3 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #1a2b48;
+}
+
+.techGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.techBox {
+  width: 90px;
+  height: 90px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+}
+
+.techBox:hover {
+  transform: translateY(-5px);
+}
+
+/* ================= CTA BANNER ================= */
+.ctaBanner {
+  padding: 50px 20px;
+  background: #4a90e2;
+  color: #ffffff;
+  text-align: center;
+}
+
+.ctaBanner h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.btnWhite {
+  background: #ffffff;
+  color: #4a90e2;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btnWhite:hover {
+  background: #f2f2f2;
+}
+
+/* ================= TABLET (768px) ================= */
+@media (max-width: 768px) {
+
+  .featureList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card {
+    padding: 30px;
+  }
+
+  .card h2 {
+    font-size: 22px;
+  }
+
+  .ctaBanner h2 {
+    font-size: 1.6rem;
+  }
+ .processSteps {
+     gap: 30px;
+  }
+
+}
+
+/* ================= MOBILE (425px) ================= */
+@media (max-width: 425px) {
+
+  .features {
+    padding: 20px 10px;
+  }
+
+  .featureList {
+    grid-template-columns: 1fr;
+  }
+
+  .featureItem {
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .wrapper {
+    padding: 20px 10px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card h2 {
+    font-size: 18px;
+  }
+
+  .card p {
+    font-size: 13px;
+  }
+
+  .techSection {
+    padding: 20px 10px;
+  }
+
+  .techSection h3 {
+    font-size: 1.4rem;
+  }
+
+  .techBox {
+    width: 70px;
+    height: 70px;
+  }
+
+  .ctaBanner {
+    padding: 20px 10px;
+  }
+
+  .ctaBanner h2 {
+    font-size: 1.4rem;
+  }
+
+  .btnWhite {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+}
+/* ================= MOBILE (425px) ================= */
+@media (max-width: 425px) {
+  
+  /* Hero section image fix */
+  .heroFlex {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .heroImage {
+    width: 100%;
+    order: 2; /* Image ni text kindaki pampadaniki */
+  }
+
+  .img {
+    width: 100% !important; 
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .heroContent {
+    order: 1;
+    padding: 0 10px;
+  }
+
+  /* Buttons mobile lo center cheyadaniki */
+  .btnGroup {
+    justify-content: center;
+    flex-direction: column; /* Optional: Buttons okadanimeda okati ravalante idi unchuko */
+    align-items: center;
+  }
+
+  .btnFilled, .btnOutline {
+    width: 100%; /* Mobile lo buttons full width unte baguntayi */
+    max-width: 250px;
+    text-align: center;
+  }
+
+  /* Migilina nee existing mobile code ikkada unchuko... */
+  .features { padding: 20px 10px; }
+  .featureList { grid-template-columns: 1fr; }
+  /* ... etc */
+}

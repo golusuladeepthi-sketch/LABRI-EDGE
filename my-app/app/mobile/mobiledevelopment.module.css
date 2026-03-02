@@ -1,0 +1,199 @@
+.container {
+  font-family: sans-serif;
+  color: #1e293b;
+}
+
+/* HERO */
+
+.heroSection {
+  background: #f8fafc;
+  padding: 100px 20px;
+}
+
+.heroWrapper {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.heroContent h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.heroContent p {
+  font-size: 18px;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 15px;
+}
+
+.primaryBtn {
+  background: #2563eb;
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.outlineBtn {
+  border: 2px solid #2563eb;
+  color: #2563eb;
+  padding: 14px 28px;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.heroImage {
+  position: relative;
+  width: 100%;
+  height: 400px;
+}
+
+.heroImage img {
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* WHY */
+
+.whySection {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.whyGrid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.whyItem {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* FEATURES */
+
+.featureSection {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.featureGrid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.featureCard {
+  background: #2563eb;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.featureCard:hover {
+  transform: translateY(-8px);
+}
+
+.iconBox {
+  margin-bottom: 15px;
+}
+
+/* PROCESS */
+
+.processSection {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.processWrapper {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.processItem {
+  text-align: center;
+}
+
+.processIcon {
+  background: #2563eb;
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* CTA */
+
+.ctaSection {
+  background: #2563eb;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.ctaSection button {
+  margin-top: 20px;
+  padding: 14px 40px;
+  background: white;
+  color: #2563eb;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+  .heroWrapper {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .whyGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .featureGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .processWrapper {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .heroContent h1 {
+    font-size: 32px;
+  }
+
+  .whyGrid,
+  .featureGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .buttonGroup {
+    flex-direction: column;
+  }
+}
