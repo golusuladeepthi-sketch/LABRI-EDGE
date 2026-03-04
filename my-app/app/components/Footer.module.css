@@ -67,7 +67,7 @@
 }
 
 .brand p {
-  color: #94a3b8;
+  color: white;
   font-size: 14px;
   margin-top: 10px;
 }
@@ -82,7 +82,7 @@
 }
 
 .icon {
-  background: #ff4d4d;
+  background: white;
   width: 32px;
   height: 32px;
   border-radius: 50%;
@@ -124,12 +124,43 @@
 }
 
 /* ✅ Mobile Media Queries (425px & 375px) */
+@media (max-width: 768px) {
+  .footer {
+    padding: 50px 15px 15px;
+  }
+
+  .newsletter {
+    flex-direction: column;
+  }
+
+  .newsletter input {
+    margin-bottom: 10px;
+  }
+  .footerSection{
+    justify-content: center;
+   }
+   /* .footerContent{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+   } */
+    .social{
+    justify-content: flex-start;
+    }
+}
+
 @media (max-width: 425px) {
+  .footer {
+    padding: 40px 12px 12px;
+  }
+
   .footerContent {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 45px;
+    gap: 30px;
+    
   }
 
   .newsletter {
@@ -137,6 +168,7 @@
     background: transparent;
     border: none;
     padding: 0;
+    width: 100%;
   }
 
   .newsletter input {
@@ -146,11 +178,74 @@
     text-align: center;
   }
 
+  .newsletter button {
+    width: 100%;
+  }
+
   .contactItem {
     justify-content: center;
   }
 
   .social {
     justify-content: center;
+  }
+
+  .footerBottom {
+    font-size: 12px;
+  }
+  .footerSection{
+    justify-content: center;
+    align-items: center;
+
+   }
+   .footerContent{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+}
+}
+@media (max-width: 375px) {
+  .footer {
+    padding: 30px 10px 10px;
+  }
+
+  .contactItem {
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .icon {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media (max-width: 320px) {
+  .footer {
+    padding: 25px 8px 8px;
+  }
+
+  .brand h2 {
+    font-size: 18px;
+    letter-spacing: 0;
+  }
+
+  .brand p {
+    font-size: 12px;
+  }
+
+  .contactItem {
+    font-size: 11px;
+  }
+
+  .socialIcon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .footerBottom {
+    font-size: 10px;
+    padding-top: 15px;
   }
 }

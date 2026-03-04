@@ -66,15 +66,56 @@
 }
 
 @media (max-width: 600px) {
+  .industries {
+    padding: 60px 15px;
+  }
+
   .cards {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
 
   .title {
     font-size: 24px;
   }
 }
- @media (min-width: 768px) {
+
+@media (max-width: 425px) {
+  .industries {
+    padding: 40px 12px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 375px) {
+  .industries {
+    padding: 30px 10px;
+  }
+}
+
+@media (max-width: 320px) {
+  .industries {
+    padding: 25px 8px;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+}
+
+@media (min-width: 768px) {
   .cards {
     grid-template-columns: repeat(3, 1fr);  /* ✅ fixed: rule properly closed */
   }

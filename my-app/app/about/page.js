@@ -2,6 +2,8 @@ import React from "react";
 import styles from "./about.module.css";
 import Image from "next/image";
 import Image1 from "../components/public/aboutus.jpg";
+import { BadgeCheck, Rocket, UserCheck } from "lucide-react";
+
 import {
   ShieldCheck,
   Award,
@@ -18,6 +20,26 @@ export default function AboutUs() {
     { name: "Customer Focus", icon: HeartHandshake },
     { name: "Reliability", icon: CheckCircle },
   ];
+const features = [
+  {
+    title: "Certified Professionals",
+    description:
+      "Our team holds industry-leading certifications and continuously updates their skills to stay ahead of technology trends.",
+    icon: BadgeCheck,
+  },
+  {
+    title: "Agile Methodology",
+    description:
+      "We implement flexible, iterative approaches that ensure faster delivery and better adaptation to changing requirements.",
+    icon: Rocket,
+  },
+  {
+    title: "Client-Centric Approach",
+    description:
+      "Your success is our priority. We tailor solutions to your unique needs and maintain transparent communication throughout.",
+    icon: UserCheck,
+  },
+];
 
   return (
     <div className={styles.aboutContainer}>
@@ -36,14 +58,14 @@ export default function AboutUs() {
         </div>
 
         <div className={styles.imageContent}>
-          <Image
-            src={Image1}// put image inside public folder
-            alt="About Image"
-            width={500}
-            height={350}
-            className={styles.image}
-          />
-        </div>
+<Image
+  src={Image1}
+  alt="About Image"
+
+  className={styles.image}
+/>       
+
+ </div>
 
       </div>
     </section>

@@ -1,5 +1,5 @@
 .servicesSection {
-  padding: 80px 10%;
+  padding: 80px 5%;
   background: #ffffff;
   text-align: center;
 }
@@ -75,7 +75,27 @@
   cursor: pointer;
   transition: 0.3s ease;
 }
+.iconBox {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  color: white;
+  margin-bottom: 15px;
+}
 
+.serviceCard {
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.serviceCard:hover {
+  transform: translateY(-8px);
+}
 .viewBtn:hover {
   background-color: #0059c1;
 }
@@ -89,11 +109,42 @@
 }
 
 @media (max-width: 600px) {
+  .servicesSection {
+    padding: 60px 3%;
+  }
+
   .servicesGrid {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
 
   .servicesTitle {
     font-size: 24px;
+  }
+}
+
+@media (max-width: 425px) {
+  .servicesSection {
+    padding: 40px 3%;
+  }
+
+  .servicesTitle {
+    font-size: 20px;
+  }
+
+  .servicesSubtitle {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 375px) {
+  .servicesSection {
+    padding: 30px 2%;
+  }
+}
+
+@media (max-width: 320px) {
+  .servicesSection {
+    padding: 25px 2%;
   }
 }

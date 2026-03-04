@@ -46,6 +46,86 @@
 }
 
 
+@media (max-width: 768px) {
+  .testimonialsSection {
+    padding: 3rem 1rem;
+  }
+
+  .sectionTitle {
+    font-size: 1.5rem;
+  }
+
+  .testimonialGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonialsSection {
+    padding: 2.5rem 1rem;
+  }
+
+  .testimonialGrid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+}
+
+@media (max-width: 425px) {
+  .testimonialsSection {
+    padding: 2rem 0.75rem;
+  }
+
+  .sectionTitle {
+    font-size: 1.25rem;
+  }
+
+  .sectionSubtitle {
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .testimonialCard {
+    padding: 1.2rem;
+  }
+
+  .testimonialText {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .testimonialsSection {
+    padding: 1.5rem 0.6rem;
+  }
+
+  .sectionTitle {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .testimonialsSection {
+    padding: 1.2rem 0.5rem;
+  }
+
+  .sectionTitle {
+    font-size: 1rem;
+  }
+
+  .sectionSubtitle {
+    font-size: 0.8rem;
+  }
+
+  .testimonialCard {
+    padding: 1rem;
+  }
+
+  .testimonialText {
+    font-size: 0.8rem;
+  }
+}
+
 @media (min-width: 768px) {
   .testimonialGrid {
     grid-template-columns: repeat(3, 1fr);

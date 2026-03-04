@@ -36,6 +36,7 @@
   text-decoration: none;
 }
 
+
 .btn {
   background-color: #0070f3;
   color: white;
@@ -49,6 +50,7 @@
 .dropdown {
   position: relative;
   cursor: pointer;
+  text-align: center;
 }
 
 .dropdownMenu {
@@ -80,20 +82,22 @@
 
  
 
-@media (max-width: 425px) {
+@media (max-width: 426px) {
   .hamburger {
     display: block;
+    
   }
 
   .links {
     flex-direction: column;
-    display: none;
+    display: flex;
     width: 100%;
     background-color: #0070f3;
     position: absolute;
     top: 100%;
     left: 0;
     padding: 1rem 0;
+    color: white;
   }
 
   .links.active {
@@ -111,26 +115,65 @@
   }
 }
 
-  
 
-@media (max-width: 500px) {
+
+
+  /* Mobile styles for screens up to 500px */
+@media (max-width: 600px) {
+  /* Navbar padding smaller on mobile */
+  .navbar {
+    padding: 1rem; /* reduce horizontal padding */
+  }
+
+  /* Hamburger icon visible */
   .hamburger {
-    display: block; 
+    display: block;
+    font-size: 1.8rem;
+    cursor: pointer;
   }
 
+  /* Links hidden by default, vertical menu */
   .links {
-    display: none;
-    flex-direction: column;
-    width: 100%;
-    background-color: #0070f3;
-    position: absolute;
-    top: 100%;
-    
-     padding: 1rem 0;
-    box-sizing: border-box; 
+    display: none;               /* hidden until hamburger clicked */
+    flex-direction: column;      /* vertical layout */
+    width: 100%;                 /* full width */
+    background-color: #0070f3;   /* mobile menu bg */
+    position: absolute;          /* overlay below navbar */
+    top: 100%;                   /* directly below navbar */
+    align-items: center;    
+    /* align left */
+    z-index: 999;                /* above content */
+    padding: 1rem 0;             /* vertical padding */
+    margin: 0;
+    overflow-x: hidden;
+              /* prevent horizontal scroll */
   }
 
+  /* Show menu when active */
   .links.active {
-    display: flex;  
+    display: flex;
+  }
+
+  /* Links styling for mobile */
+  .links a {
+    color: white;
+    padding: 0.5rem 1rem;
+    word-break: break-word; /* prevent text overflow */
+  }
+
+  /* Dropdown inside mobile menu */
+  .dropdownMenu {
+    position: static;          /* dropdown flows vertically */
+    box-shadow: none;
+    background: #005bb5;
+    /* padding-left: 0; */
+    color:white;           /* no extra padding */
+  }
+
+  .dropdownMenu li a {
+    color: white;
+    padding: 0.5rem 1rem;
   }
 }
+
+ 

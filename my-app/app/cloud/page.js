@@ -1,8 +1,30 @@
 import styles from "./CloudSolutions.module.css";
-import { FaUserTie, FaCloud, FaChartLine, FaHandHoldingDollar, FaShieldHalved, FaCircleCheck } from "react-icons/fa6";
- import Image1 from "../components/public/cloudsolution.jpg";
+import {
+  FaMagnifyingGlass,
+  FaArrowRight,
+  FaChartLine,
+  FaHeadset,
+  FaCircleCheck,
+  FaCloud
+} from "react-icons/fa6";
+ import CloudImage from "../components/public/cloudsolution.jpg";
 import Image from "next/image";
-export default function CloudSolution() { 
+
+ export default function CloudSolution() {
+
+const benefits = [
+  { img: "/cloud/scalability.png", title: "Scalability", desc: "Scale resources up or down based on demand" },
+  { img: "/cloud/cost.png", title: "Cost Savings", desc: "Reduce infrastructure and operational costs" },
+  { img: "/cloud/security.png", title: "Enhanced Security", desc: "Enterprise-grade security and compliance" },
+  { img: "/cloud/continuity.png", title: "Business Continuity", desc: "Reliable backup and disaster recovery" },
+ 
+];
+const steps = [
+  { title: "Assessment", desc: "Analyze current infrastructure", icon: <FaMagnifyingGlass /> },
+  { title: "Migration", desc: "Secure cloud transition", icon: <FaArrowRight /> },
+  { title: "Optimization", desc: "Performance enhancement", icon: <FaChartLine /> },
+  { title: "Ongoing Support", desc: "24/7 monitoring & support", icon: <FaHeadset /> }
+];
   return (
     <>
       {/* HERO SECTION */}
@@ -19,13 +41,12 @@ export default function CloudSolution() {
           </div>
         </div>
 <div className={styles.heroImage}>
- <Image
-          src=  { Image1 }     
-          alt="Cloud solution"
-           style={{ objectFit: "contain" }}
-         />
-           </div>
-         
+<Image
+  src={CloudImage}
+  alt="Cloud Solution"
+  width={500}
+  height={300}
+/></div>         
       </section>
 
       {/* WHY CHOOSE SECTION */}
@@ -60,31 +81,51 @@ export default function CloudSolution() {
           <button className={styles.primaryBtn}>Get Started Today</button>
         </div>
       </section>
-
-      {/* BENEFITS SECTION */}
+    <div className={styles.container}>
+      {/* ===== BENEFITS ===== */}
       <section className={styles.benefitsSection}>
-        <h3>Benefits of Our Cloud Solutions</h3>
+        <h2>Benefits of Our Cloud Solutions</h2>
 
         <div className={styles.grid}>
-          <div>
-            <FaChartLine size={40} />
-            <h4>Scalability</h4>
-            <p>Scale resources up or down based on demand.</p>
-          </div>
-
-          <div>
-            <FaHandHoldingDollar size={40} />
-            <h4>Cost Savings</h4>
-            <p>Reduce infrastructure and operational costs.</p>
-          </div>
-
-          <div>
-            <FaShieldHalved size={40} />
-            <h4>Enhanced Security</h4>
-            <p>Enterprise-grade security and compliance.</p>
-          </div>
+          {benefits.map((item, index) => (
+            <div key={index} className={styles.card}>
+              <div className={styles.imageWrapper}>
+                <Image
+                  src={item.img}
+                  alt={item.title}
+                  fill
+                  className={styles.image}
+                />
+              </div>
+              <h3>{item.title}</h3>
+              <p>{item.desc}</p>
+            </div>
+          ))}
         </div>
       </section>
-    </>
+
+      {/* ===== PROCESS ===== */}
+      <section className={styles.processSection}>
+        <h2>Our Cloud Solutions Process</h2>
+
+        <div className={styles.processWrapper}>
+          {steps.map((step, index) => (
+            <div key={index} className={styles.step}>
+              <div className={styles.icon}>{step.icon}</div>
+              <h4>{step.title}</h4>
+              <p>{step.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ===== CTA ===== */}
+      <section className={styles.ctaSection}>
+        <h2>Ready to move your business to the cloud?</h2>
+        <button className={styles.ctaButton}>Get Started Today</button>
+      </section>
+    </div>
+
+     </>
   );
 }

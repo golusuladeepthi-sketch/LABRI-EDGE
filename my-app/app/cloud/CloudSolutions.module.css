@@ -31,8 +31,9 @@
 /* Buttons */
 .heroButtons {
   display: flex;
-  gap: 15px;
+  gap: 20px;
   flex-wrap: wrap;
+  justify-content: flex-start;
 }
 
 .primaryBtn {
@@ -77,6 +78,7 @@
   width: 100%;
   height: auto;
   object-fit: contain;
+  border-radius: 12px;
 }
 
 /* WHY SECTION */
@@ -94,8 +96,8 @@
 
 .whyItems {
   display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
+  justify-content: left;
+  /* flex-wrap: wrap; */
   gap: 25px;
 }
 
@@ -129,6 +131,124 @@
   color: #0070f3;
   margin-bottom: 20px;
 }
+.wrapper {
+  background: #ffffff;
+  padding: 80px 20px;
+  overflow-x: hidden;
+}
+
+/* ================= BENEFITS ================= */
+
+.benefitsSection {
+  max-width: 1200px;
+  margin: 0 auto 80px auto;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 60px;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.benefitCard {
+  text-align: center;
+}
+
+.imageWrapper {
+  position: relative;
+  height: 120px;
+  width: 100%;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.benefitTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.benefitDesc {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* ================= PROCESS ================= */
+
+.processSection {
+  background: #f8fafc;
+  padding: 100px 20px;
+}
+
+.processWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.processContainer {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.processLine {
+  position: absolute;
+  top: 32px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #e2e8f0;
+  z-index: 0;
+}
+
+.step {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  flex: 1;
+}
+
+.iconCircle {
+  width: 65px;
+  height: 65px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px auto;
+  font-size: 22px;
+  box-shadow: 0 10px 20px rgba(59, 130, 246, 0.2);
+}
+
+.stepTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.stepDesc {
+  font-size: 14px;
+  color: #64748b;
+  max-width: 180px;
+  margin: 0 auto;
+}
+
 
 .tag {
   color: #0070f3;
@@ -171,6 +291,7 @@
   padding: 30px;
   border-radius: 10px;
   transition: 0.3s ease;
+  justify-content: center;
 }
 
 .grid div:hover {
@@ -202,10 +323,624 @@
   }
 
   .heroContent h1 {
-    font-size: 36px;
+    font-size: 32px;
+    align-items: center;
+   }
+
+  .card {
+    padding: 30px;
+  }
+}
+/* …existing rules… */
+
+/* HERO IMAGE */
+.heroImage {
+  flex: 1;
+  /* remove hard size constraints so the box can shrink */
+  min-width: 0;        /* allows flex to shrink below its content */
+  width: 100%;         /* take as much space as available */
+  max-width: 500px;    /* keep the desktop ceiling */
+}
+.container {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ================= BENEFITS ================= */
+
+.benefitsSection {
+  background: white;
+  padding: 80px 20px;
+  text-align: center;
+  box-shadow: white 0px 0px 0px 1px, #e2e8f0 0px 1px 3px, #e2e8f0 0px 1px 2px;
+}
+
+.benefitsSection h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 50px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.card p {
+  font-size: 14px;
+  color: #64748b;
+  /* margin-top: 8px; */
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  height: 100px;
+}
+
+.image {
+  object-fit: contain;
+}
+
+/* ================= PROCESS ================= */
+
+.processSection {
+  background: #f8fafc;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.processSection h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 60px;
+}
+
+.processWrapper {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.step {
+  max-width: 200px;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 20px;
+}
+
+.step h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.step p {
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 6px;
+}
+
+/* ================= CTA ================= */
+
+.ctaSection {
+  background: linear-gradient(to right, #2563eb, #3b82f6);
+  padding: 70px 20px;
+  text-align: center;
+  color: white;
+}
+
+.ctaSection h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+.ctaButton {
+  background: white;
+  color: #2563eb;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ctaButton:hover {
+  background: #e2e8f0;
+}
+
+
+.heroImage img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.whyItems {
+  justify-content: center;
+  align-items: center;
+}
+.whyItems span {
+  justify-content: center;
+  align-items: center;
+}
+
+/* existing responsive rule for tablet/desktop */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .benefitsGrid {
+    grid-template-columns: 1fr;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .benefitsSection h2,
+  .processSection h2 {
+    font-size: 24px;
+  }
+
+  .ctaSection h2 {
+    font-size: 20px;
+  }
+
+  /* .processWrapper {
+    flex-direction: column;
+    align-items: center;
+  } */
+
+  .processContainer {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .processLine {
+    display: none;
+  }
+
+  .heroImage {
+    max-width: 100%;      /* already there – kept for completeness */
+  }
+
+  .heroContent h1 {
+    font-size: 32px;
+    align-items: center;
   }
 
   .card {
     padding: 30px;
+  }
+  .heroButtons {
+    justify-items: center;
+    align-items: center;
+     justify-content: center; 
+  }
+}
+
+/* small‑phone breakpoints */
+@media (max-width: 425px) {
+  .hero {
+    padding: 60px 4%;
+  }
+  .heroImage {
+    max-width: 90%;       /* leave a little horizontal margin */
+    margin: 0 auto;
+  }
+  .heroContent h1 { font-size: 28px; }
+  .benefitsSection{
+    flex-direction: wrap;
+  }
+  .whyItems {
+     gap: 20px;
+     flex-wrap: wrap;
+  }
+  .whyItems span {
+    font-size: 14px;
+    justify-content: center;
+    align-items: center;
+  }
+  .heroButtons {
+    
+    justify-content: center;
+    
+  }
+}
+
+/* ================= TABLETS (1024px) ================= */
+@media (max-width: 1024px) {
+  
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .processWrapper {
+    gap: 50px;
+  }
+  .sectionTitle {
+    font-size: 24px;
+  }
+  .iconCircle {
+    width: 55px;
+    height: 55px;
+    font-size: 18px;
+  }
+  .stepTitle {
+    font-size: 16px;
+  }
+}
+
+/* ================= MOBILE: 425px ================= */
+@media (max-width: 425px) {
+  .hero {
+    padding: 50px 4%;
+    gap: 30px;
+  }
+  .heroContent h1 {
+    font-size: 32px;
+    margin-bottom: 16px;
+  }
+  .heroContent p {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+  .heroImage {
+    min-width: 100%;
+    max-width: 100%;
+  }
+  .heroButtons {
+    flex-direction: column;
+    gap: 12px;
+    justify-content: flex-start;
+    
+    }
+  
+  .primaryBtn,
+  .outlineBtn {
+    width: 100%;
+    padding: 12px 20px;
+  }
+  
+  .whySection {
+    padding: 50px 4%;
+   }
+  .whySection h3 {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+  .whyItems {
+    flex-direction: column;
+    gap: 16px;
+    justify-content: flex-start;
+    text-align: left;
+  }
+  .whyItems span {
+    font-size: 15px;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .expertiseSection {
+    padding: 50px 4%;
+  }
+  .card {
+    padding: 30px 20px;
+    max-width: 100%;
+  }
+  .card h2 {
+    font-size: 24px;
+  }
+  .iconBox {
+    font-size: 32px;
+  }
+  
+  .benefitsSection {
+    padding: 50px 4%;
+  }
+  .benefitsSection h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .grid div {
+    padding: 20px 16px;
+  }
+  .imageWrapper {
+    height: 100px;
+  }
+  
+  .processSection {
+    padding: 50px 4%;
+  }
+  .processSection h2 {
+    font-size: 24px;
+    margin-bottom: 32px;
+  }
+  .processWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+  }
+  .step {
+    text-align: center;
+  }
+  .iconCircle {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+  .stepTitle {
+    font-size: 16px;
+  }
+  .stepDesc {
+    font-size: 13px;
+  }
+  
+  .ctaSection {
+    padding: 40px 4%;
+  }
+  .ctaSection h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  .ctaButton {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+}
+
+/* ================= MOBILE: 375px ================= */
+@media (max-width: 375px) {
+  .hero {
+    padding: 40px 3%;
+    gap: 20px;
+  }
+  .heroContent h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+  .heroContent p {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+  .heroButtons {
+    flex-direction: column;
+    gap: 10px;
+
+  }
+  .primaryBtn,
+  .outlineBtn {
+    width: 100%;
+    font-size: 14px;
+    padding: 11px 16px;
+  }
+  
+  .whySection {
+    padding: 40px 3%;
+  }
+  .whySection h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+  .whyItems span {
+    font-size: 14px;
+  }
+  
+  .expertiseSection {
+    padding: 40px 3%;
+  }
+  .card {
+    padding: 24px 16px;
+  }
+  .card h2 {
+    font-size: 22px;
+  }
+  .description {
+    font-size: 14px;
+  }
+  
+  .benefitsSection {
+    padding: 40px 3%;
+  }
+  .benefitsSection h2 {
+    font-size: 22px;
+    margin-bottom: 24px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .grid div {
+    padding: 16px 12px;
+  }
+  .imageWrapper {
+    height: 90px;
+    margin-bottom: 16px;
+  }
+  
+  .processSection {
+    padding: 40px 3%;
+  }
+  .processSection h2 {
+    font-size: 22px;
+    margin-bottom: 28px;
+  }
+  .step {
+    padding: 0;
+  }
+  .iconCircle {
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+  .stepTitle {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  .stepDesc {
+    font-size: 12px;
+  }
+  
+  .ctaSection {
+    padding: 32px 3%;
+  }
+  .ctaSection h2 {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  .ctaButton {
+    padding: 11px 20px;
+    font-size: 13px;
+  }
+}
+
+/* ================= MOBILE: 320px ================= */
+@media (max-width: 320px) {
+  .hero {
+    padding: 30px 2%;
+    gap: 15px;
+  }
+  .heroContent h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  .heroContent p {
+    font-size: 14px;
+    margin-bottom: 16px;
+    line-height: 1.5;
+  }
+  .primaryBtn,
+  .outlineBtn {
+    width: 100%;
+    font-size: 13px;
+    padding: 10px 12px;
+    border-radius: 4px;
+  }
+  
+  .whySection {
+    padding: 32px 2%;
+  }
+  .whySection h3 {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+  .whyItems span {
+    font-size: 13px;
+    gap: 6px;
+  }
+  
+  .expertiseSection {
+    padding: 32px 2%;
+  }
+  .card {
+    padding: 20px 12px;
+    border-radius: 8px;
+  }
+  .card h2 {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+  .description {
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+  .iconBox {
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+  
+  .benefitsSection {
+    padding: 32px 2%;
+  }
+  .benefitsSection h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .grid div {
+    padding: 12px 10px;
+  }
+  .imageWrapper {
+    height: 80px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+  }
+  .grid h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  .grid p {
+    font-size: 12px;
+  }
+  
+  .processSection {
+    padding: 32px 2%;
+  }
+  .processSection h2 {
+    font-size: 20px;
+    margin-bottom: 24px;
+  }
+  .step {
+    padding: 0;
+  }
+  .iconCircle {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .stepTitle {
+    font-size: 14px;
+    margin-bottom: 3px;
+  }
+  .stepDesc {
+    font-size: 11px;
+  }
+  
+  .ctaSection {
+    padding: 28px 2%;
+  }
+  .ctaSection h2 {
+    font-size: 17px;
+    margin-bottom: 14px;
+  }
+  .ctaButton {
+    padding: 10px 16px;
+    font-size: 12px;
   }
 }

@@ -72,6 +72,56 @@
 }
 
 /* Responsive */
+@media (max-width: 768px) {
+  .blogSection {
+    padding: 60px 15px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .blogGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 425px) {
+  .blogSection {
+    padding: 40px 12px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .image {
+    height: 150px;
+  }
+}
+
+@media (max-width: 375px) {
+  .blogSection {
+    padding: 30px 10px;
+  }
+}
+
+@media (max-width: 320px) {
+  .blogSection {
+    padding: 25px 8px;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+}
+
 @media (min-width: 768px) {
   .blogGrid {
     grid-template-columns: repeat(3, 1fr);

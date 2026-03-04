@@ -56,6 +56,75 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
+@media (max-width: 768px) {
+  .techSection {
+    padding: 60px 15px;
+  }
+
+  .techTitle {
+    font-size: 24px;
+  }
+
+  .techGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .techGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 425px) {
+  .techSection {
+    padding: 40px 12px;
+  }
+
+  .techTitle {
+    font-size: 20px;
+  }
+
+  .techDescription {
+    font-size: 14px;
+  }
+
+  .techGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .techCard {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 375px) {
+  .techSection {
+    padding: 30px 10px;
+  }
+
+  .techGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 320px) {
+  .techSection {
+    padding: 25px 8px;
+  }
+
+  .techTitle {
+    font-size: 18px;
+  }
+
+  .techCard {
+    padding: 14px;
+    font-size: 13px;
+  }
+}
+
 @media (min-width: 600px) {
   .techGrid {
     grid-template-columns: repeat(3, 1fr);
