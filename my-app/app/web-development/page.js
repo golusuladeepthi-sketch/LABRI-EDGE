@@ -14,7 +14,7 @@ export default function WebDevelopment() {
   const steps = [
     {
       icon: <FaClipboardList />,
-      title: "Requirement Analysis",
+      title: "Requirement ",
     },
     {
       icon: <FaPencilRuler />,
@@ -22,7 +22,7 @@ export default function WebDevelopment() {
     },
     {
       icon: <FaCode />,
-      title: "Development",
+      title: "Development ",
     },
     {
       icon: <FaRocket />,

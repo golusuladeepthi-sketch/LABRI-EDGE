@@ -196,4 +196,8 @@
   .featureCard {
     padding: 16px 12px;
   }
+  .aboutTitle{
+    align-items: center;
+    justify-content: center;
+  }
 }

@@ -25,6 +25,8 @@ const steps = [
   { title: "Optimization", desc: "Performance enhancement", icon: <FaChartLine /> },
   { title: "Ongoing Support", desc: "24/7 monitoring & support", icon: <FaHeadset /> }
 ];
+   
+
   return (
     <>
       {/* HERO SECTION */}
@@ -50,17 +52,25 @@ const steps = [
       </section>
 
       {/* WHY CHOOSE SECTION */}
-      <section className={styles.whySection}>
-        <h3>Why Choose Our Cloud Solutions?</h3>
-
-        <div className={styles.whyItems}>
-          <span><FaCircleCheck /> Tailored Cloud Strategies</span>
-          <span><FaCircleCheck /> Seamless Cloud Migration</span>
-          <span><FaCircleCheck /> Cost-Effective Solutions</span>
-          <span><FaCircleCheck /> 24/7 Expert Support</span>
-        </div>
-      </section>
-
+      <section className={styles.features}>
+             <div className={styles.containerCenter}>
+               <h3>Why Choose Our Web Cloud Solutions?</h3>
+               <div className={styles.featureList}>
+                 <div className={styles.featureItem}>
+                   <span>✔</span> Tailored cloud strategies
+                 </div>
+                 <div className={styles.featureItem}>
+                   <span>✔</span> Seamless migration process
+                 </div>
+                 <div className={styles.featureItem}>
+                   <span>✔</span> Cost-effective solutions
+                 </div>
+                 <div className={styles.featureItem}>
+                   <span>✔</span> 24/7 Expert support
+                 </div>
+               </div>
+             </div>
+           </section>
       {/* EXPERTISE SECTION */}
       <section className={styles.expertiseSection}>
         <div className={styles.card}>
@@ -105,19 +115,19 @@ const steps = [
       </section>
 
       {/* ===== PROCESS ===== */}
-      <section className={styles.processSection}>
-        <h2>Our Cloud Solutions Process</h2>
+<section className={styles.processSection}>
+  <h2 className={styles.heading}>Our Cloud Solutions Process</h2>
 
-        <div className={styles.processWrapper}>
-          {steps.map((step, index) => (
-            <div key={index} className={styles.step}>
-              <div className={styles.icon}>{step.icon}</div>
-              <h4>{step.title}</h4>
-              <p>{step.desc}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+  <div className={styles.processWrapper}>
+    {steps.map((step, index) => (
+      <div key={index} className={styles.step}>
+        <div className={styles.icon}>{step.icon}</div>
+        <h4 className={styles.title}>{step.title}</h4>
+        <p className={styles.desc}>{step.desc}</p>
+      </div>
+    ))}
+  </div>
+</section>
 
       {/* ===== CTA ===== */}
       <section className={styles.ctaSection}>

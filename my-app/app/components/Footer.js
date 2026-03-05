@@ -1,50 +1,64 @@
-import Link from 'next/link';
-import styles from './Footer.module.css';
+import Link from "next/link";
+import styles from "./Footer.module.css";
 
 export default function Footer() {
   return (
     <footer className={styles.footer}>
-      {/* Newsletter Section */}
+
+      {/* Newsletter */}
       <div className={styles.newsletterContainer}>
         <div className={styles.newsletter}>
           <input type="email" placeholder="Subscribe to Newsletter" />
-          <button type="submit">Subscribe</button>
+          <button>Subscribe</button>
         </div>
       </div>
 
-      {/* Main Footer Content */}
+      {/* Footer Content */}
       <div className={styles.footerContent}>
-        <div className={`${styles.footerSection} ${styles.brand}`}>
-          <h2>BIZPER</h2>
-          <p>Building amazing digital experiences</p>
+
+        {/* Logo */}
+        <div className={styles.footerSection}>
+          <div className={styles.logo}>
+            <span className={styles.logoBox}>LA</span>
+            <span>BRI EDGE</span>
+          </div>
         </div>
 
-        <div className={`${styles.footerSection} ${styles.contact}`}>
+        {/* Contact */}
+        <div className={styles.footerSection}>
           <div className={styles.contactItem}>
-            <span className={styles.icon}>📞</span>
+            <span>📞</span>
             <span>+1 (555) 123-4567</span>
           </div>
+
           <div className={styles.contactItem}>
-            <span className={styles.icon}>✉️</span>
+            <span>✉️</span>
             <span>hello@bizper.com</span>
           </div>
+
           <div className={styles.contactItem}>
-            <span className={styles.icon}>📍</span>
+            <span>📍</span>
             <span>123 Business St, Suite 100</span>
           </div>
         </div>
 
-        <div className={`${styles.footerSection} ${styles.social}`}>
-          <Link href="/" className={styles.socialIcon}>f</Link>
-          <Link href="/" className={styles.socialIcon}>t</Link>
-          <Link href="/" className={styles.socialIcon}>in</Link>
-          <Link href="/" className={styles.socialIcon}>ig</Link>
+        {/* Social */}
+        <div className={styles.footerSection}>
+          <div className={styles.social}>
+            <Link href="/" className={styles.socialIcon}>f</Link>
+            <Link href="/" className={styles.socialIcon}>t</Link>
+            <Link href="/" className={styles.socialIcon}>in</Link>
+            <Link href="/" className={styles.socialIcon}>ig</Link>
+          </div>
         </div>
+
       </div>
 
+      {/* Bottom */}
       <div className={styles.footerBottom}>
-        <p>&copy; {new Date().getFullYear()} BIZPER. All rights reserved.</p>
+        © {new Date().getFullYear()} BIZPER. All rights reserved.
       </div>
+
     </footer>
   );
 }

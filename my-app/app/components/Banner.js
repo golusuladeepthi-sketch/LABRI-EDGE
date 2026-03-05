@@ -25,7 +25,7 @@ export default function Banner() {
         </div>
       </div>
 
-      <div style={{ position: "relative", width: "100%", height: "400px"   }}>
+      <div style={{ position: "relative", width: "100%", height: "400px", borderRadius: "10px",   }}>
         <Image
           src={ Image1 }
           alt="Banner"
