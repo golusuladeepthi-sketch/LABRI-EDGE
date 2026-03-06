@@ -43,13 +43,13 @@ const steps = [
           </div>
         </div>
 <div className={styles.heroImage}>
-<Image
-  src={CloudImage}
-  alt="Cloud Solution"
-  width={500}
-  height={300}
-/></div>         
-      </section>
+  <Image
+    src={CloudImage}
+    alt="Cloud Solution"
+    className={styles.image}
+  />
+</div>      
+</section>
 
       {/* WHY CHOOSE SECTION */}
       <section className={styles.features}>
@@ -132,6 +132,7 @@ const steps = [
       {/* ===== CTA ===== */}
       <section className={styles.ctaSection}>
         <h2>Ready to move your business to the cloud?</h2>
+      
         <button className={styles.ctaButton}>Get Started Today</button>
       </section>
     </div>

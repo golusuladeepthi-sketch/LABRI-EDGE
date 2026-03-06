@@ -2,6 +2,7 @@
   padding: 80px 20px;
   background-color: #f9fafc;
   text-align: center;
+  margin-top: 50px;
  }
 
 .container {
@@ -46,6 +47,7 @@
   border-radius: 12px;
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
   transition: 0.3s ease;
+  text-align: left;
   }
 
 .card:hover {

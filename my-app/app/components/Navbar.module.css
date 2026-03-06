@@ -138,7 +138,8 @@
     flex-direction: column;      /* vertical layout */
     width: 100%;                 /* full width */
     background-color: #0070f3;   /* mobile menu bg */
-    position: absolute;          /* overlay below navbar */
+    position: absolute; 
+    color: white;         /* overlay below navbar */
     top: 100%;                   /* directly below navbar */
     align-items: center;    
     /* align left */
@@ -146,7 +147,9 @@
     padding: 1rem 0;             /* vertical padding */
     margin: 0;
     overflow-x: hidden;
-              /* prevent horizontal scroll */
+    border-radius: 8px;
+          margin-top: 8px; 
+          border-color: aqua;   /* prevmaent horizontal scroll */
   }
 
   /* Show menu when active */

@@ -24,7 +24,7 @@ export default function LandingPage() {
 
           <div className={styles.heroContent}>
             <h1>
-              Mobile App <br /> Development
+              Mobile App  Development
             </h1>
             <p>
               We create innovative and user-friendly mobile apps
@@ -50,28 +50,28 @@ export default function LandingPage() {
       </section>
 
       {/* Why Choose Us */}
-      <section className={styles.whySection}>
-        <h2>Why Choose Our Mobile App Development?</h2>
+<section className={styles.whyChoose}>
+  <div className={styles.container}>
+    <h3>Why Choose Our Mobile App Development?</h3>
 
-        <div className={styles.whyGrid}>
-          {[
-            "Agile Development",
-            "User-Centric Design",
-            "High Performance",
-            "24/7 Expert Support",
-          ].map((item, i) => (
-            <div key={i} className={styles.whyItem}>
-              <CheckCircle size={18} />
-              <span>{item}</span>
-            </div>
-          ))}
+    <div className={styles.featuresGrid}>
+      {[
+        "Agile Development",
+        "User-Centric Design",
+        "High Performance",
+        "24/7 Expert Support",
+      ].map((item, i) => (
+        <div key={i} className={styles.featureItem}>
+          <CheckCircle className={styles.icon} size={18}/>
+          <span>{item}</span>
         </div>
-      </section>
-
+      ))}
+    </div>
+  </div>
+</section>
       {/* Features */}
       <section className={styles.featureSection}>
-        <h2>Key Features We Focus On</h2>
-
+        <h2>Key Features of Our Mobile Apps</h2>
         <div className={styles.featureGrid}>
           <FeatureCard icon={<Smartphone />} title="User-Friendly UI" desc="Creative interfaces" />
           <FeatureCard icon={<Zap />} title="Fast Performance" desc="Smooth experience" />

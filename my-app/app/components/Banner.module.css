@@ -1,159 +1,236 @@
- /* Updated Background and Container */
-.bannerContainer {
-  display: flex;
-  padding: 40px 50px;
-  background: linear-gradient(135deg, #f8faff 0%, #ffffff 100%); /* Changed to gradient */
-  color: #111827; /* Darker black */
-  /* gap: 60px; Increased gap */
+/* GLOBAL */
+
+.bannerContainer{
+  width:100%;
+  padding:60px 5%;
+  background:linear-gradient(135deg,#f8faff 0%,#ffffff 100%);
+  overflow:hidden;
+}
+
+/* SWIPER */
+
+.swiper{
+  width:100%;
+}
+.swiper button prev,
+.swiper button next{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+  flex-wrap:wrap;
+}
+/* SLIDE LAYOUT */
+
+.bannerSlide{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+  flex-wrap:wrap;
   
 }
-.Banner-module__CvxZpa__title{
-  width: 700 px;
-   }
 
-/* Updated Badge to match Image 2 */
-.trustedBadge {
-  background: #eef2ff; /* Light blue/indigo bg */
-  color: #4f46e5;      /* Indigo text */
-  padding: 8px 16px;
-  border-radius: 50px; /* Fully pill-shaped */
-  font-size: 14px;
-  font-weight: 600;
-  display: inline-block;
-  
-  border: none;
+/* TEXT */
+
+.bannerContent{
+  flex:1;
+  min-width:300px;
+  max-width:600px;
 }
 
-/* Tightened Title */
-.title {
-  font-size: 2.5rem;
-  line-height: 1.1;
-   
-  font-weight: 800;
-  letter-spacing: -0.02em;
+.badge{
+  background:#e0ecff;
+  color:#2563eb;
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:14px;
+  font-weight:600;
+  display:inline-block;
 }
 
-/* Darker Description for contrast */
-.description {
-  color: #64748b; 
-  margin-bottom: 40px;
-  font-size: 1.15rem;
-  max-width: 500px;
+.title{
+  font-size:48px;
+  font-weight:700;
+  margin:20px 0;
+  line-height:1.2;
+  color:#0f172a;
 }
 
-/* Button with Shadow */
-.btnPrimary {
-  padding: 16px 32px;
-  background: #2563eb;
-  color: white;
-  border: none;
-  border-radius: 10px;
-  cursor: pointer;
-  font-weight: 600;
-  box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.3); /* Added shadow */
+.description{
+  font-size:18px;
+  color:#64748b;
+  margin-bottom:30px;
+  line-height:1.6;
 }
 
- .btnSecondary {
-  padding: 16px 32px;
-  background: white;
-  color: #111827;
-  border: 1px solid #224ba3;
-  border-radius: 10px;
-  cursor: pointer;
-  font-weight: 600;
-  margin-left: 10px;
+/* BUTTONS */
 
+.bannerBtns{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
 }
-  .bannerImg {
-  border-radius: 32px; /* Increased from 12px */
-  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-  /* width: 100%; */
- }
-  /* Tablet / Medium Devices */
-@media (max-width: 768px) {
-  .bannerContainer {
-    flex-direction: column;
-    padding: 60px 20px;
-    gap: 40px;
-    text-align: center;
-  }
 
-  .title {
-    font-size: 1.5rem; /* smaller than desktop 3.5rem */
-    line-height: 1.2;
-  }
+.btnPrimary{
+  background:#2563eb;
+  color:white;
+  padding:12px 26px;
+  border:none;
+  border-radius:8px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
 
-  .description {
-    font-size: 1.05rem; /* slightly smaller */
-    max-width: 90%;
-    margin: 0 auto 24px auto;
-  }
+.btnPrimary:hover{
+  background:#1d4ed8;
+}
 
-  .bannerBtns {
-    justify-content: center;
-    flex-direction: column;
-    gap: 12px;
-  }
 .btnSecondary{
-  margin-top: 10px;
-}
-  .btnPrimary, .btnSecondary {
-    width: 70%; /* make buttons slightly smaller for tablet */
-   }
-
-  .imageWrapper {
-    width: 100%;
-   }
-  
-}
-@media (max-width: 425px) {
-  .bannerContainer {
-    padding: 20px 15px !important;
-    flex-direction: column;
-  }
-
-  .title {
-    font-size: 1.5rem;
-    line-height: 1.2;
-  }
-
-  .description {
-    font-size: 0.95rem;
-    max-width: 100%;
-  }
-
-  .btnPrimary, .btnSecondary {
-    width: 100%;
-    margin-left: 0 !important;
-    margin-top: 10px;
-  }
+  border:2px solid #2563eb;
+  padding:12px 26px;
+  border-radius:8px;
+  background:transparent;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
 }
 
-@media (max-width: 375px) {
-  .bannerContainer {
-    padding: 15px 12px !important;
-  }
-
-  .title {
-    font-size: 1.5rem;
-  }
+.btnSecondary:hover{
+  background:#2563eb;
+  color:white;
 }
 
-@media (max-width: 320px) {
-  .bannerContainer {
-    padding: 15px 10px !important;
+/* IMAGE */
+
+.bannerImage{
+  flex:1;
+  position:relative;
+  min-width:300px;
+  aspect-ratio: 520 / 420;
+  width:100%;
+}
+
+.bannerImg{
+  object-fit:cover;
+  border-radius:16px;
+  width:100%;
+  height:100%;
+}
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+
+@media(max-width:1024px){
+
+  .bannerContainer{
+    padding:50px 5%;
   }
 
-  .title {
-    font-size: 1.15rem;
-     line-height: 1.2;
-     text-align: center;
-    font-style: normal;
-      text-align: center;    
-   }
-
-  .description {
-    font-size: 0.9rem;
+  .title{
+    font-size:38px;
   }
- 
- }
+
+  .description{
+    font-size:16px;
+  }
+
+  .bannerImage{
+    aspect-ratio: 420 / 340;
+  }
+
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media(max-width:768px){
+
+  .bannerSlide{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .bannerContent{
+    max-width:100%;
+  }
+
+  .title{
+    font-size:30px;
+  }
+
+  .description{
+    font-size:15px;
+  }
+
+  .bannerBtns{
+    justify-content:center;
+  }
+
+  .bannerImage{
+    width:100%;
+    aspect-ratio: 3 / 2;
+  }
+
+}
+
+/* ========================= */
+/* SMALL MOBILE */
+/* ========================= */
+
+@media(max-width:425px){
+
+  .title{
+    font-size:24px;
+  }
+
+  .description{
+    font-size:14px;
+  }
+
+  .bannerBtns{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .btnPrimary,
+  .btnSecondary{
+    width:200px;
+  }
+
+  .bannerImage{
+    aspect-ratio: 4 / 3;
+  }
+
+}
+
+/* ========================= */
+/* EXTRA SMALL */
+/* ========================= */
+
+@media(max-width:375px){
+
+  .title{
+    font-size:22px;
+  }
+
+  .description{
+    font-size:13px;
+  }
+
+}
+
+@media(max-width:320px){
+
+  .title{
+    font-size:20px;
+  }
+
+  .description{
+    font-size:12px;
+  }
+
+}

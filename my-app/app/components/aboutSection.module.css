@@ -5,7 +5,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 60px;
+  /* gap: 60px; */
   background: linear-gradient(135deg, #e8f0fe 0%, #f0f4fa 60%, #ffffff 100%);
   padding: 60px 80px;
   max-width: 1200px;
@@ -81,7 +81,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
-}
+  }
 
 .featureCard {
   background: #ffffff;
@@ -93,6 +93,7 @@
 
 /* .featureCard:first-child {
   border: 2px solid #3b6cf7;
+  
 } */
 
 .featureCard:hover {
@@ -143,6 +144,7 @@
 
   .cardsGrid {
     grid-template-columns: 1fr;
+    /* display: flex; */
   }
 }
 
@@ -166,7 +168,7 @@
   .cardsGrid {
     grid-template-columns: 1fr;
     gap: 16px;
-  }
+   }
 
   .featureCard {
     padding: 20px 16px;

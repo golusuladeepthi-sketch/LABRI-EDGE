@@ -2,7 +2,7 @@
 
 .container {
   max-width:1200px;
-  margin:0 auto;
+  /* margin:0 auto; */
   padding:0 20px;
 }
 
@@ -14,20 +14,25 @@ padding:60px 0;
 }
 
 .heroFlex{
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:40px;
-flex-wrap:wrap;
+
+    background: linear-gradient(to right, #f8fbff, #eef5ff);
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 7%;
+    display: flex;
 }
+
 
 .heroContent{
 flex:1;
+justify-content: center;
 }
 
 .heroContent h1{
-font-size:48px;
-margin-bottom:15px;
+font-size:1.5rem;
+margin-bottom:10px;
 color:#1a2b48;
 margin-left: 20px;
 }
@@ -89,8 +94,8 @@ text-align:center;
 }
 
 .features h3{
-font-size:32px;
-margin-bottom:40px;
+font-size:1.5rem;
+margin-bottom:30px;
 color:#1a2b48;
 }
 
@@ -116,7 +121,7 @@ gap:8px;
 
 .wrapper{
 background:#f0f4f8;
-padding:60px 20px;
+padding:30px 20px;
 display:flex;
 justify-content:center;
 }
@@ -155,13 +160,13 @@ font-weight:bold;
 
 .processSection{
 background:#f2f4f8;
-padding:80px 20px;
+padding:30px 20px;
 text-align:center;
 }
 
 .heading{
 font-size:32px;
-margin-bottom:60px;
+margin-bottom:40px;
 }
 
 .processContainer{
@@ -209,7 +214,7 @@ background:#cbd5e1;
 /* ================= TECHNOLOGIES ================= */
 
 .techSection{
-padding:60px 20px;
+padding:30px 20px;
 background:#f0f4ff;
 text-align:center;
 }
@@ -243,7 +248,8 @@ justify-content:center;
 background:#4a90e2;
 color:#fff;
 text-align:center;
-padding:60px 20px;
+padding:40px 60px;
+/* width: 100%; */
 }
 
 .ctaBanner h2{

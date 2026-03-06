@@ -13,7 +13,7 @@
 .hero {
   background:#f8fafc;  
   color: rgb(17, 14, 14);
-  padding: 80px 0;
+  padding: 30px 0;
 }
 
 .hero .container {
@@ -67,6 +67,7 @@
   max-width: 500px; /* desktop ceiling */
   height: 400px; /* initial aspect ratio for desktop */
   margin: 0 auto; /* center on narrow viewports */
+  border-radius: 10px;
 }
 
 /* ================= WHY ================= */
@@ -154,7 +155,7 @@
   }
   
   .whyChoose h3 {
-    font-size: 16px;
+    font-size: 18px;
     margin-bottom: 15px;
   }
   
@@ -172,7 +173,7 @@
 /* ================= TRANSFORM ================= */
 
 .transform {
-  padding: 80px 0;
+  padding: 20px 0;
   background: #f8fafc;
   color: rgb(17, 14, 14);
   text-align: center;
@@ -194,6 +195,7 @@
 .iconBox {
   font-size: 40px;
   margin-bottom: 20px;
+  color: #2563eb;
 }
 
 .btnBlueShadow {
@@ -348,14 +350,14 @@
   }
   
   .featureCard p {
-    font-size: 11px;
+    font-size: 15px;
   }
   
   .featureIcon {
     font-size: 18px;
     margin-bottom: 6px;
   }
-}
+  }
 
 /* ================= PROCESS ================= */
 
@@ -532,7 +534,7 @@
     height: 25px;
     margin: 8px 0;
   }
-}
+ }
 
 @media (max-width: 320px) {
   .process {
@@ -560,7 +562,7 @@
   }
   
   .step p {
-    font-size: 12px;
+    font-size: 14px;
     margin: 5px 0 0 0;
   }
   

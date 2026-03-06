@@ -57,16 +57,15 @@ const features = [
           </div>
         </div>
 
-        <div className={styles.imageContent}>
-<Image
-  src={Image1}
-  alt="About Image"
-
-  className={styles.image}
-/>       
-
- </div>
-
+<div className={styles.imageContent}>
+  <Image
+    src={Image1}
+    alt="About Image"
+    fill
+    className={styles.image}
+    priority
+  />
+</div>
       </div>
     </section>
 
