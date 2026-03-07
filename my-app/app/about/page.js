@@ -50,7 +50,7 @@ const features = [
         <div className={styles.textContent}>
           <h1>About Us</h1>
           <p>Innovating IT Solutions Since 2011</p>
-
+<p>To empower businesses with modern technology solutions that enhance productivity and growth.</p>
           <div className={styles.buttons}>
             <button className={styles.primaryBtn}>Learn More</button>
             <button className={styles.secondaryBtn}>Contact</button>

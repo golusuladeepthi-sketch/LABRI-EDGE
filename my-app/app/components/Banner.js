@@ -16,7 +16,7 @@ import Image3 from "./public/banner3.jpg";
 export default function Banner() {
   const slides = [
     {
-      title: "Innovative Software Solutions for Modern Businesses",
+      title: "Innovative Software Solutions for  Businesses",
       desc: "Transform your business with cutting-edge technology.",
       image: Image1,
     },
@@ -41,6 +41,13 @@ export default function Banner() {
         autoplay={{ delay: 3000, disableOnInteraction: false }}
         loop={true}
         className={styles.swiper}
+        breakpoints={{
+          // breakpoints match the CSS media queries
+          320: { slidesPerView: 1, spaceBetween: 5 },
+          425: { slidesPerView: 1, spaceBetween: 8 },
+          768: { slidesPerView: 1, spaceBetween: 10 },
+          1024: { slidesPerView: 1, spaceBetween: 20 },
+        }}
       >
         {slides.map((slide, index) => (
           <SwiperSlide key={index}>
